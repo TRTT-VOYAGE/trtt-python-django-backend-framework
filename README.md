@@ -1,4 +1,4 @@
-# trtt-python-django-backend-framework
+# TRTT Python Django Backend Framework
 
 ## 👑 DIAMOND KING ASSISTANT — AI COLLABORATOR
 
